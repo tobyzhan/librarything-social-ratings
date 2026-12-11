@@ -4,8 +4,8 @@
 
 LibraryThing is a book-cataloging website where members rate books from 0.5 to 5 stars and can connect with other members. We asked one question: **if you know who someone's friends are, can you predict their star ratings more accurately?**
 
-- 🎥 **Demo video:** [cse158_final_video.mp4](https://drive.google.com/file/d/1dqmA5vx-jYKTvGHtD_WNjtlkoZ9YqocP/view?usp=sharing)
-- 📓 **Workbook:** [workbook.html](workbook.html) (open in a browser; all figures and tables are embedded) or [workbook.ipynb](workbook.ipynb)
+- **Demo video:** [cse158_final_video.mp4](https://drive.google.com/file/d/1dqmA5vx-jYKTvGHtD_WNjtlkoZ9YqocP/view?usp=sharing)
+- **Workbook:** [workbook.html](workbook.html) (open in a browser; all figures and tables are embedded) or [workbook.ipynb](workbook.ipynb)
 
 ## The short answer
 
